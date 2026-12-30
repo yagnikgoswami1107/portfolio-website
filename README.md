@@ -39,3 +39,8 @@ Open `current/index.html` in any modern browser. No build step or server is requ
 - Upwork: https://www.upwork.com/freelancers/~0144519ca1513ba77a
 - Freelancer: https://www.freelancer.com/u/DevYagnik
 - GitHub: https://github.com/yagnikgoswami1107
+
+## Publishing
+Live site: https://yagnikgoswami1107.github.io/portfolio-website/
+GitHub Pages serves root `index.html` from `main`, `/ (root)`. Keep root `index.html` in sync with `current/index.html`; `versions/` holds snapshots of each version.
+
