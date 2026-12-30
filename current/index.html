@@ -9,7 +9,7 @@
 <meta name="description" content="Yagnik Goswami — Flutter developer in Adelaide for healthcare and fintech. Doctor Diary and OneCase. Remote, up to 24 hrs/week, $25/hr.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Baloo+2:wght@700;800&family=Caveat:wght@700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Caveat:wght@700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet">
 <style>
 :root{
  --sky:#c7e6f7;--sky2:#bfe0f2;--cream:#f2f1e9;--streak:#fff6e0;--ink:#111;
@@ -564,73 +564,6 @@ nav.boot{transform:translateY(-14px)}
 html.theming body,html.theming section,html.theming header,html.theming .tile .canvas,
 html.theming .platform,html.theming a,html.theming button{transition:background-color .3s,color .3s,border-color .3s!important}
 
-/* ===== v8: hello load / liquid glass / crystal wall ===== */
-.boot{opacity:0;transform:none;transition:none}
-body.ready .boot{opacity:1;transform:none}
-.hero .mask>span{transform:none;transition:none}
-.sc-ahead{opacity:.3}
-.sc-front{background:var(--lime);color:#111}
-#loader{z-index:60;background:var(--cream);transition:opacity .38s ease,visibility .38s}
-#loader .panel{inset:5.5vh 6vw;animation:panelExpand .65s cubic-bezier(.16,1,.3,1) 1.2s both;
- background:
-  linear-gradient(rgba(17,17,17,.07) 1px,transparent 1px),
-  linear-gradient(90deg,rgba(17,17,17,.07) 1px,transparent 1px),
-  linear-gradient(180deg,var(--sky),var(--sky2));
- background-size:12.5% 25%,12.5% 25%,100% 100%}
-@keyframes panelExpand{from{inset:5.5vh 6vw}to{inset:0}}
-#loader .panel::before{opacity:.55;animation:vignetteOut .65s cubic-bezier(.16,1,.3,1) 1.2s both}
-@keyframes vignetteOut{from{opacity:.55;transform:scale(1)}to{opacity:0;transform:scale(1.18)}}
-.load-hello{position:relative;z-index:2;font-family:"Baloo 2",Archivo,sans-serif;font-weight:800;
- font-size:13.2vw;letter-spacing:-.02em;line-height:1;transform:translateY(2vh);text-align:center;
- background:linear-gradient(180deg,#6db9ef 0%,#a8d9f7 38%,#dff3ff 62%,#ffffff 88%,#eaf7ff 100%);
- -webkit-background-clip:text;background-clip:text;color:transparent;
- filter:drop-shadow(0 3px 0 rgba(255,255,255,.8)) drop-shadow(0 16px 24px rgba(38,92,140,.4));
- animation:loadHelloIn .9s cubic-bezier(.16,1,.3,1) both}
-@keyframes loadHelloIn{from{opacity:0;transform:translateY(2vh) scale(.96)}to{opacity:1;transform:translateY(2vh) scale(1)}}
-.load-bar{position:absolute;z-index:1;left:50%;top:52%;width:min(620px,46vw);height:2px;
- transform:translate(-50%,0);background:rgba(17,17,17,.16);overflow:hidden;
- animation:loadBarOut .3s ease 1.25s both}
-.load-bar i{display:block;height:100%;background:#111;transform-origin:0 50%;
- animation:loadFill 1.2s cubic-bezier(.3,.7,.4,1) both}
-@keyframes loadFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes loadBarOut{to{opacity:0}}
-#loader .load-arrow{right:auto;left:80%;bottom:auto;top:63%;color:#fff;font-size:24px;
- padding:12px 18px;border-radius:14px;transform:rotate(8deg);
- background:linear-gradient(160deg,#9fd8ff,#3d8fd1 55%,#1f6fb4);
- box-shadow:inset 0 2px 3px rgba(255,255,255,.85),inset 0 -6px 10px rgba(10,60,110,.45),0 16px 26px -10px rgba(31,111,180,.65);
- animation:loadHelloIn .8s cubic-bezier(.16,1,.3,1) .3s both}
-body.skipped #loader .panel,body.skipped #helloWrap{animation:none}
-#crystal,#crystalFront{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-#crystal{z-index:0}#crystalFront{z-index:2;opacity:.8}
-.halftone{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.5;
- background-image:radial-gradient(rgba(17,17,17,.18) 1px,transparent 1.4px);background-size:13px 13px;
- -webkit-mask-image:radial-gradient(ellipse at center,transparent 40%,#000 96%);
- mask-image:radial-gradient(ellipse at center,transparent 40%,#000 96%)}
-html[data-theme="dark"] .halftone{background-image:radial-gradient(rgba(242,241,233,.16) 1px,transparent 1.4px)}
-.hero .streak{z-index:1}
-.chrome-wrap{position:relative;z-index:2;padding:10px 0 0}
-#helloWrap{animation:helloGrow .65s cubic-bezier(.16,1,.3,1) 1.2s both;will-change:transform}
-@keyframes helloGrow{from{transform:scale(.576)}to{transform:scale(1)}}
-#helloTilt{will-change:transform;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.22,1,.36,1)}
-#helloCanvas{display:block;width:min(74vw,1140px);height:auto;margin:0 auto;touch-action:pan-y;cursor:pointer}
-.hello-label{text-align:center;margin-top:2px;font-family:"JetBrains Mono",monospace;
- font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#17456e}
-html[data-theme="dark"] .hello-label{color:#bfe0f2}
-.hero-bottom{position:relative;z-index:4;margin-top:-5.5vh}
-.hero .streak{opacity:.3}
-#sparks{position:absolute;inset:0;pointer-events:none;z-index:3}
-.spark{width:auto;height:auto;background:none;clip-path:none;animation:none;will-change:transform}
-.spark i{display:block;width:16px;height:16px;background:var(--lime);
- clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);
- animation:twinkle 2.6s ease-in-out infinite}
-.spark.big i{width:24px;height:24px}
-.rain-sticker{box-shadow:0 10px 18px -8px rgba(17,17,17,.45),inset 0 1px 2px rgba(255,255,255,.7)}
-@media(max-width:860px){
- #helloCanvas{width:94vw}.load-hello{font-size:19vw}.load-bar{width:64vw}
- .hello-label{letter-spacing:.18em;font-size:9.5px;padding:0 8px}
- #loader .load-arrow{left:74%;top:60%;font-size:19px;padding:9px 14px}
- .hero-bottom{margin-top:0}}
-
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  *,*::before,*::after{animation:none!important;transition:none!important}
@@ -644,16 +577,11 @@ html[data-theme="dark"] .hello-label{color:#bfe0f2}
 </head>
 <body>
 <div id="loader" role="button" aria-label="Skip intro" tabindex="0">
-  <div class="panel">
-  <div class="load-bar" aria-hidden="true"><i></i></div>
-  <div class="load-hello" aria-hidden="true">hello</div>
+  <div class="panel"><div class="load-chrome" aria-hidden="true">FLUTTER</div>
   <span class="load-arrow" aria-hidden="true">↘</span>
-  <span class="cross" style="top:24%;left:36%" aria-hidden="true"></span>
-  <span class="cross" style="top:24%;right:24%" aria-hidden="true"></span>
-  <span class="cross" style="top:72%;left:36%" aria-hidden="true"></span>
-  </div>
+  <div class="bar" aria-hidden="true"><i></i></div>
+  <p>Yagnik Goswami · Adelaide</p></div>
 </div>
-<noscript><style>.boot{opacity:1!important}#loader{display:none}</style></noscript>
 <div id="wipe" aria-hidden="true"></div>
 <div class="frame" aria-hidden="true"><i class="v1"></i><i class="v2"></i><i class="v3"></i><i class="v4"></i></div>
 <div id="progress" aria-hidden="true"><i></i></div>
@@ -682,10 +610,7 @@ html[data-theme="dark"] .hello-label{color:#bfe0f2}
 <main id="homeView">
 <!-- 01 HERO -->
 <div class="hero-pin"><header class="hero" id="top" data-chapter="01|The hook">
-  <canvas id="crystal" aria-hidden="true"></canvas>
-  <div class="halftone" aria-hidden="true"></div>
   <div class="streak s1" aria-hidden="true"></div><div class="streak s2" aria-hidden="true"></div>
-  <canvas id="crystalFront" aria-hidden="true"></canvas>
   <span class="cross" style="top:24%;left:36%" aria-hidden="true"></span>
   <span class="cross" style="top:24%;right:24%" aria-hidden="true"></span>
   <span class="cross" style="top:68%;left:36%" aria-hidden="true"></span>
@@ -693,14 +618,13 @@ html[data-theme="dark"] .hello-label{color:#bfe0f2}
     <div class="hero-cols boot" style="--bd:.22s" aria-hidden="true">
       <span>Flutter Developer</span><span>Adelaide, Australia</span><span><b>Available · Remote</b></span>
     </div>
-    <div class="chrome-wrap" id="helloWrap">
-      <div id="sparks" aria-hidden="true"></div>
-      <div id="helloTilt">
-        <canvas id="helloCanvas" role="img" aria-label="hello"></canvas>
-      </div>
-    </div>
+    <div class="chrome-wrap boot" style="--bd:0s">
+      <span class="spark" style="top:22%;left:16%" aria-hidden="true"></span>
+      <span class="spark" style="top:30%;right:14%;animation-delay:.9s" aria-hidden="true"></span>
+      <span class="spark" style="bottom:26%;left:26%;animation-delay:1.7s" aria-hidden="true"></span>
+      <div class="chrome" id="chrome" aria-hidden="true">FLUTTER<small>HEALTHCARE · FINTECH · REAL-TIME</small></div></div>
     <div class="hero-bottom">
-      <h1 class="boot">
+      <h1>
         <span class="mask" style="--d:.24s"><span>Serious data.</span></span>
         <span class="mask" style="--d:.32s"><span><span class="hl">Beautiful</span></span></span>
         <span class="mask" style="--d:.4s"><span class="serif">software.</span></span>
@@ -1086,29 +1010,20 @@ html[data-theme="dark"] .hello-label{color:#bfe0f2}
  var reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
  document.getElementById("yr").textContent = new Date().getFullYear();
 
- /* load sequence: hello centre 0–1.2s, expansion 1.2–1.85s,
-    all text scramble-in at final position from 1.4s, skippable */
- var loader = document.getElementById("loader"), loaderDone = false, introTimers = [];
- function revealText(scrambleIt){
-   document.body.classList.add("ready");
-   if(scrambleIt && !reduced) scrambleInAll();
- }
- function finishIntro(){
+ /* preloader: max ~1.2s, skippable */
+ var loader = document.getElementById("loader"), loaderDone = false;
+ function hideLoader(){
    if(loaderDone) return; loaderDone = true;
-   introTimers.forEach(clearTimeout);
    loader.classList.add("done");
+   document.body.classList.add("ready");
+   document.querySelectorAll(".hero .mask").forEach(function(m){ m.classList.add("in"); });
+   setTimeout(function(){ document.querySelectorAll("nav [data-scramble]").forEach(scramble); }, 380);
  }
- function skipIntro(){
-   if(loaderDone) return;
-   document.body.classList.add("skipped");
-   revealText(false); finishIntro();
- }
- if(reduced){ revealText(false); finishIntro(); }
+ if(reduced){ hideLoader(); }
  else{
-   introTimers.push(setTimeout(function(){ revealText(true); }, 1400));
-   introTimers.push(setTimeout(finishIntro, 1680));
-   loader.addEventListener("click", skipIntro);
-   loader.addEventListener("keydown", skipIntro);
+   setTimeout(hideLoader, 1050);
+   loader.addEventListener("click", hideLoader);
+   loader.addEventListener("keydown", hideLoader);
  }
 
  /* Adelaide clock */
@@ -1181,58 +1096,6 @@ html[data-theme="dark"] .hello-label{color:#bfe0f2}
      else { el.textContent = original; delete el.dataset.scrambling; }
    })(start);
  }
- /* scramble-in: every hero text block, in place, char-by-char L→R.
-    Dynamic readouts (clock/coords/chapter) are left untouched. */
- var SCR_SKIP = {themeState:1,soundState:1,adlTime:1,coords:1,chNow:1,chName:1};
- function scrambleInBlock(el, delay){
-   var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
-     acceptNode: function(n){
-       if(!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-       for(var p = n.parentElement; p && p !== el; p = p.parentElement)
-         if(p.id && SCR_SKIP[p.id]) return NodeFilter.FILTER_REJECT;
-       return NodeFilter.FILTER_ACCEPT;
-     }});
-   var nodes = []; while(walker.nextNode()) nodes.push(walker.currentNode);
-   var chars = [];
-   nodes.forEach(function(n){
-     var frag = document.createDocumentFragment();
-     n.nodeValue.split("").forEach(function(c){
-       if(c === " " || c === "\u00a0"){ frag.appendChild(document.createTextNode(c)); return; }
-       var s = document.createElement("span");
-       s.className = "sc sc-ahead"; s.dataset.ch = c;
-       s.textContent = GLYPHS[Math.floor(Math.random()*GLYPHS.length)];
-       frag.appendChild(s); chars.push(s);
-     });
-     n.parentNode.replaceChild(frag, n);
-   });
-   if(!chars.length) return;
-   var dur = Math.max(520, Math.min(1150, chars.length * 30));
-   var start = performance.now() + delay, frame = 0;
-   (function step(t){
-     if(t < start){ requestAnimationFrame(step); return; }
-     frame++;
-     var p = Math.min(1, (t-start)/dur), frontier = Math.floor(chars.length * p);
-     chars.forEach(function(s, i){
-       if(i < frontier){ s.className = "sc"; s.textContent = s.dataset.ch; }
-       else if(i === frontier){
-         s.className = "sc sc-front";
-         if(frame % 2) s.textContent = GLYPHS[Math.floor(Math.random()*GLYPHS.length)];
-       } else {
-         s.className = "sc sc-ahead";
-         if(frame % 3 === 0) s.textContent = GLYPHS[Math.floor(Math.random()*GLYPHS.length)];
-       }
-     });
-     if(p < 1) requestAnimationFrame(step);
-     else chars.forEach(function(s){ s.replaceWith(document.createTextNode(s.dataset.ch)); });
-   })(performance.now());
- }
- function scrambleInAll(){
-   var blocks = [];
-   document.querySelectorAll("nav .brand, nav .nav-links a, nav .nav-links button," +
-     ".hero-cols span, .hello-label, .hero h1, .scroll-cue .q, .scroll-cue .n, .meta-bar > span")
-     .forEach(function(el){ blocks.push(el); });
-   blocks.forEach(function(el){ scrambleInBlock(el, Math.random()*150); });
- }
  document.querySelectorAll("[data-scramble]").forEach(function(el){
    el.addEventListener("mouseenter", function(){ scramble(el); });
    el.addEventListener("focus", function(){ scramble(el); });
@@ -1281,7 +1144,7 @@ html[data-theme="dark"] .hello-label{color:#bfe0f2}
        if(Math.random() < .5) el.style.left = (1.5 + Math.random()*8) + "%";
        else el.style.right = (1.5 + Math.random()*8) + "%";
      } else el.style.left = (22 + Math.random()*52) + "%";
-     var fall = Math.max(180, container.clientHeight - 15 - Math.random()*34);
+     var fall = Math.max(180, container.clientHeight - 64 - Math.random()*46);
      el.style.setProperty("--fall", fall + "px");
      el.style.setProperty("--dur", (3.8 + Math.random()*1.8) + "s");
      el.style.setProperty("--r0", (-14 + Math.random()*10) + "deg");
@@ -1299,228 +1162,14 @@ html[data-theme="dark"] .hello-label{color:#bfe0f2}
  stickerRain(hero);
  stickerRain(document.querySelector(".finale"));
 
- /* ===== hello liquid glass + crystal wall ===== */
- var chrome = document.getElementById("helloWrap");
- var helloTilt = document.getElementById("helloTilt");
- var helloCv = document.getElementById("helloCanvas"), hctx = helloCv.getContext("2d");
- var crystalCv = document.getElementById("crystal"), cctx = crystalCv.getContext("2d");
- var frontCv = document.getElementById("crystalFront"), fctx = frontCv.getContext("2d");
- var baseCv = document.createElement("canvas"), tintCv = document.createElement("canvas"), shadowCv = document.createElement("canvas");
- var DPR = Math.min(2, window.devicePixelRatio || 1);
- var HW = 800, HH = 288, PAD = 46;
- var ptr = {x:-9999, y:-9999, tx:-9999, ty:-9999, strength:0, target:0};
- var heroVisible = true, glassRunning = false;
-
- /* sparkles around the word */
- var sparkEls = [];
- (function makeSparks(){
-   var box = document.getElementById("sparks");
-   var spots = [[9,26],[17,72],[27,14],[38,84],[50,10],[62,86],[73,16],[84,70],[92,30],[45,92],[66,8],[14,48]];
-   spots.forEach(function(sp, i){
-     var s = document.createElement("span");
-     s.className = "spark" + (i % 4 === 0 ? " big" : "");
-     s.style.left = sp[0] + "%"; s.style.top = sp[1] + "%";
-     var inner = document.createElement("i");
-     inner.style.animationDuration = (1.6 + (i % 5) * .35) + "s";
-     inner.style.animationDelay = (-i * .37) + "s";
-     s.appendChild(inner); box.appendChild(s);
-     sparkEls.push({el:s, x:sp[0]/100, y:sp[1]/100});
-   });
- })();
-
- function renderHelloBase(){
-   baseCv.width = HW * DPR; baseCv.height = HH * DPR;
-   var b = baseCv.getContext("2d");
-   b.setTransform(DPR,0,0,DPR,0,0);
-   b.clearRect(0,0,HW,HH);
-   var font = function(px){ return "800 " + px + "px 'Baloo 2', Archivo, sans-serif"; };
-   b.font = font(100);
-   var w100 = b.measureText("hello").width || 290;
-   var fs = 100 * (HW - PAD*2) / w100;
-   b.font = font(fs); b.textAlign = "center"; b.textBaseline = "middle";
-   var cx = HW/2, cy = HH/2 + fs*.04;
-   var grad = b.createLinearGradient(0, cy-fs*.52, 0, cy+fs*.52);
-   grad.addColorStop(0, "#2f97e6"); grad.addColorStop(.3, "#7cc7f5");
-   grad.addColorStop(.55, "#cdeffb"); grad.addColorStop(.82, "#ffffff");
-   grad.addColorStop(1, "#d9f1ff");
-   b.fillStyle = grad; b.fillText("hello", cx, cy);
-   /* inner crystal light: caustic bands + specular, clipped to letterforms */
-   b.globalCompositeOperation = "source-atop";
-   var spec = b.createLinearGradient(0, cy-fs*.55, 0, cy-fs*.05);
-   spec.addColorStop(0, "rgba(255,255,255,.85)"); spec.addColorStop(1, "rgba(255,255,255,0)");
-   b.fillStyle = spec; b.fillRect(0,0,HW,HH);
-   for(var i=0;i<6;i++){
-     b.save();
-     b.translate(HW*(.12+i*.16), HH/2); b.rotate(-.62);
-     var band = b.createLinearGradient(-46,0,46,0);
-     band.addColorStop(0,"rgba(255,246,224,0)");
-     band.addColorStop(.5,"rgba(255,246,224," + (.34 - i*.03) + ")");
-     band.addColorStop(1,"rgba(255,246,224,0)");
-     b.fillStyle = band; b.fillRect(-46,-HH,92,HH*2);
-     b.restore();
-   }
-   var foot = b.createLinearGradient(0, cy+fs*.18, 0, cy+fs*.55);
-   foot.addColorStop(0,"rgba(120,200,255,0)"); foot.addColorStop(1,"rgba(120,200,255,.4)");
-   b.fillStyle = foot; b.fillRect(0,0,HW,HH);
-   b.globalCompositeOperation = "source-over";
-   b.lineWidth = Math.max(1.4, fs*.008);
-   b.strokeStyle = "rgba(38,110,175,.7)";
-   b.strokeText("hello", cx, cy);
-   /* tinted copy for chromatic fringe */
-   tintCv.width = baseCv.width; tintCv.height = baseCv.height;
-   var t = tintCv.getContext("2d");
-   t.drawImage(baseCv,0,0);
-   t.globalCompositeOperation = "source-in";
-   t.fillStyle = "#ff5fd2"; t.fillRect(0,0,tintCv.width,tintCv.height);
-   /* pre-blurred soft shadow, drawn unsliced beneath the glass */
-   shadowCv.width = baseCv.width; shadowCv.height = baseCv.height;
-   var sh = shadowCv.getContext("2d");
-   try{ sh.filter = "blur(" + Math.round(13*DPR) + "px)"; }catch(e){}
-   sh.drawImage(baseCv,0,0);
-   sh.filter = "none";
-   sh.globalCompositeOperation = "source-in";
-   sh.fillStyle = "rgba(30,90,145,.55)"; sh.fillRect(0,0,shadowCv.width,shadowCv.height);
- }
- function sizeGlass(){
-   HW = Math.max(280, helloCv.clientWidth || 800);
-   HH = Math.round(HW * .36);
-   helloCv.width = HW * DPR; helloCv.height = HH * DPR;
-   helloCv.style.height = HH + "px";
-   var hw = hero.clientWidth, hh = hero.clientHeight;
-   [crystalCv, frontCv].forEach(function(cv){
-     cv.width = Math.min(1600, hw) * DPR; cv.height = Math.min(1100, hh) * DPR;
-   });
-   renderHelloBase();
-   if(reduced) drawGlass(0);
- }
-
- /* crystal caustics: elongated cream lozenges, denser behind the word */
- var lozenges = [];
- (function makeLozenges(){
-   for(var i=0;i<17;i++){
-     var centerBias = i < 11;
-     lozenges.push({
-       x: centerBias ? .5 + (Math.random()-.5)*.62 : Math.random(),
-       y: centerBias ? .5 + (Math.random()-.5)*.55 : Math.random(),
-       len: 180 + Math.random()*340, wid: 34 + Math.random()*64,
-       ang: -.58 - Math.random()*.2, phase: Math.random()*6.28,
-       speed: .14 + Math.random()*.22, alpha: .10 + Math.random()*.2,
-       front: i >= 14
-     });
-   }
- })();
- function drawCaustics(ctx, cv, t, front){
-   var W = cv.width / DPR, H = cv.height / DPR;
-   ctx.setTransform(DPR,0,0,DPR,0,0);
-   ctx.clearRect(0,0,W,H);
-   var dark = document.documentElement.getAttribute("data-theme") === "dark";
-   lozenges.forEach(function(L){
-     if(L.front !== front) return;
-     var x = L.x*W + Math.sin(t*L.speed + L.phase)*26;
-     var y = L.y*H + Math.cos(t*L.speed*.8 + L.phase)*18;
-     var wid = L.wid * (1 + Math.sin(t*L.speed*1.4 + L.phase)*.22);
-     ctx.save(); ctx.translate(x,y); ctx.rotate(L.ang); ctx.scale(1, wid/L.len);
-     var g = ctx.createRadialGradient(0,0,0, 0,0,L.len/2);
-     var a = L.alpha * (front ? .5 : 1);
-     g.addColorStop(0, dark ? "rgba(190,225,255," + a + ")" : "rgba(255,248,228," + a + ")");
-     g.addColorStop(.55, dark ? "rgba(140,190,240," + a*.45 + ")" : "rgba(255,242,210," + a*.45 + ")");
-     g.addColorStop(1, "rgba(255,248,228,0)");
-     ctx.fillStyle = g;
-     ctx.beginPath(); ctx.arc(0,0,L.len/2,0,6.29); ctx.fill();
-     ctx.restore();
-   });
- }
-
- function drawGlass(tms){
-   var t = tms / 1000;
-   /* smoothed pointer + strength (lerp ~0.1/frame, slow relax) */
-   ptr.x += (ptr.tx - ptr.x) * .12;
-   ptr.y += (ptr.ty - ptr.y) * .12;
-   ptr.strength += (ptr.target - ptr.strength) * (ptr.target > ptr.strength ? .09 : .045);
-   var s = ptr.strength;
-   hctx.setTransform(DPR,0,0,DPR,0,0);
-   hctx.clearRect(0,0,HW,HH);
-   var slice = 3, sigma = HW * .16;
-   function pass(src, dxOff, alpha){
-     hctx.globalAlpha = alpha;
-     for(var x=0; x<HW; x+=slice){
-       var dx = x - ptr.x;
-       var infl = Math.exp(-(dx*dx)/(2*sigma*sigma)) * s;
-       var idle = Math.sin(x*.016 + t*1.5) * 2.2 + Math.sin(x*.006 - t*.9) * 1.6;
-       var oy = idle + infl * (ptr.y - HH/2) * .10;
-       var sx = x - infl * dx * .20;
-       var dh = HH * (1 + infl * .07);
-       hctx.drawImage(src, sx*DPR, 0, slice*DPR, HH*DPR,
-                      x + dxOff, oy - (dh-HH)/2, slice, dh);
-     }
-     hctx.globalAlpha = 1;
-   }
-   hctx.globalAlpha = .5;
-   hctx.drawImage(shadowCv, 0, 16, HW, HH);
-   hctx.globalAlpha = 1;
-   if(s > .04){ pass(tintCv, -s*4.5, .32*s); pass(tintCv, s*4.5, .2*s); }
-   pass(baseCv, 0, 1);
-   /* moving light band inside the glass */
-   hctx.globalCompositeOperation = "source-atop";
-   var bx = ((t * .07) % 1.5 - .25) * HW;
-   var band = hctx.createLinearGradient(bx-90,0,bx+90,0);
-   band.addColorStop(0,"rgba(255,255,255,0)");
-   band.addColorStop(.5,"rgba(255,255,255,.20)");
-   band.addColorStop(1,"rgba(255,255,255,0)");
-   hctx.save(); hctx.translate(HW/2,HH/2); hctx.rotate(-.5); hctx.translate(-HW/2,-HH/2);
-   hctx.fillStyle = band; hctx.fillRect(bx-90,-HH,180,HH*3);
-   hctx.restore();
-   hctx.globalCompositeOperation = "source-over";
-   drawCaustics(cctx, crystalCv, t, false);
-   drawCaustics(fctx, frontCv, t, true);
-   /* sparkles flare near the pointer */
-   var wrapR = chrome.getBoundingClientRect(), helloR = helloCv.getBoundingClientRect();
-   sparkEls.forEach(function(sp){
-     var sxp = wrapR.left + sp.x*wrapR.width, syp = wrapR.top + sp.y*wrapR.height;
-     var d = Math.hypot(sxp - (ptr.tx + helloR.left), syp - (ptr.ty + helloR.top));
-     var flare = s * Math.max(0, 1 - d/340);
-     sp.el.style.transform = "scale(" + (1 + flare*1.5).toFixed(2) + ")";
-     sp.el.style.opacity = String(.75 + flare*.25);
-   });
- }
- function glassLoop(tms){
-   if(!heroVisible || document.hidden){ glassRunning = false; return; }
-   drawGlass(tms);
-   requestAnimationFrame(glassLoop);
- }
- function startGlass(){
-   if(reduced || glassRunning) return;
-   glassRunning = true; requestAnimationFrame(glassLoop);
- }
- new IntersectionObserver(function(entries){
-   entries.forEach(function(en){ heroVisible = en.isIntersecting; if(heroVisible) startGlass(); });
- }, {threshold:.04}).observe(hero);
- document.addEventListener("visibilitychange", function(){ if(!document.hidden) startGlass(); });
-
- function glassPointer(e){
-   var r = helloCv.getBoundingClientRect();
-   ptr.tx = e.clientX - r.left; ptr.ty = e.clientY - r.top;
-   var near = e.clientX > r.left - 90 && e.clientX < r.right + 90 &&
-              e.clientY > r.top - 70 && e.clientY < r.bottom + 70;
-   ptr.target = near ? 1 : 0;
-   var nx = Math.max(-1, Math.min(1, (e.clientX/innerWidth - .5) * 2));
-   var ny = Math.max(-1, Math.min(1, (e.clientY/innerHeight - .5) * 2));
-   helloTilt.style.transform = "perspective(900px) rotateY(" + (nx*2.6).toFixed(2) +
-     "deg) rotateX(" + (-ny*2.2).toFixed(2) + "deg)";
- }
- if(!reduced){
-   hero.addEventListener("pointermove", glassPointer, {passive:true});
-   hero.addEventListener("pointerdown", glassPointer, {passive:true});
-   hero.addEventListener("pointerleave", function(){
-     ptr.target = 0; helloTilt.style.transform = "";
+ /* chrome parallax */
+ var chrome = document.getElementById("chrome");
+ if(matchMedia("(hover:hover) and (pointer:fine)").matches && !reduced){
+   hero.addEventListener("pointermove", function(e){
+     var x = e.clientX/innerWidth - .5, y = e.clientY/innerHeight - .5;
+     chrome.style.transform = "rotateY(" + (x*10) + "deg) rotateX(" + (-y*8) + "deg)";
    }, {passive:true});
  }
- sizeGlass(); startGlass();
- if(document.fonts && document.fonts.ready) document.fonts.ready.then(sizeGlass);
- var glassResizeT = null;
- addEventListener("resize", function(){
-   clearTimeout(glassResizeT); glassResizeT = setTimeout(sizeGlass, 160);
- });
 
  /* pinned statement: letter reveal + warp starfield */
  var pinned = document.getElementById("pinned"), pText = document.getElementById("pinnedText");

@@ -31,6 +31,7 @@ Open `current/index.html` in any modern browser. No build step or server is requ
 - **v7** — Decluttered professional redesign: generous whitespace, one idea per screen, matched animation sequence.
 - **v8** (2026-12-30) — Hello first-load animation, liquid-glass hover with bottom coordinates/stickers, crystal caustic lighting.
 - Current version in `current/`.
+- 2026-12-30 — Reverted live/current to v7 at Yagnik's request; v8 kept in versions/v8.
 
 
 ## Links
